@@ -1,0 +1,156 @@
+@font-face {
+    font-family: insta;
+    src: url("./assets/insta.woff2");
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: insta;
+}
+
+.sec1{
+    width: 55%;
+    height: 100%;
+    background-color: #0c0f14;
+    color: white;
+    border-right: 3px solid #444;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.sec1 h1{
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+#close-friends{
+    color: #fc38be;
+}
+
+#insta-img{
+    height: 300px;
+}
+
+#insta-logo{
+    font-size: 4rem;
+    position: absolute;
+    top: 5%;
+    left: 3%;
+    color: #fc38be;
+}
+
+.sec2{
+    width: 45%;
+    height: 100%;
+    position: absolute;
+    left: 55%;
+    top: 0;
+    padding: 100px 50px;
+    background-color: #1f1f1f;
+    color: white;
+}
+
+.sec2 div{
+    position: relative;
+    padding: 0 50px;
+    margin-bottom: 30px;
+}
+
+.sec2 div i{
+    position: absolute;
+    left: 15px;
+    top: 5px;
+}
+
+.sec2 input{
+    width: 100%;
+    height: 60px;
+    background-color: transparent;
+    border: 1px solid #444;
+    outline: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    color:white;
+    font-family: insta;
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+.sec2 input::placeholder{
+    font-family: insta;
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+#inp1, #inp2{
+    margin-bottom: 15px;
+}
+
+.sec2 button{
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 999px;
+    color: white;
+    font-family: insta;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    padding: 12px 0;
+}
+
+#btn1{
+    background-color: #235eac;
+    margin-bottom: 15px;
+}
+
+#btn2{
+    background-color: transparent;
+    margin-bottom: 15px;
+}
+
+#btn3{
+    background-color: #28292b;
+    margin-bottom: 15px;
+    margin-top: 30px;
+}
+
+#facebook-logo{
+    color: #3e7ac9;
+    margin-right: 10px;
+}
+
+#btn4{
+    border: 1px solid #3e7ac9;
+    background-color: transparent;
+    color: #3e7ac9;
+    margin-bottom: 15px;
+}
+
+.sec2 span{
+    background-color: transparent;
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+

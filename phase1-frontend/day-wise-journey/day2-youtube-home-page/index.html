@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+    <aside>
+        <div class="logo">
+            <i class="fa-solid fa-bars"></i>
+            <img id="youtube-logo" src="./assets/youtube-logo.png" alt="Youtube Logo">    
+        </div>
+        <div class="btns">
+            <button class="active">
+                <i class="fa-solid fa-house-chimney"></i>
+                <span>Home</span>
+            </button>
+            <button>
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <span>Shorts</span>
+            </button>
+            <button>
+                <i class="fa-regular fa-circle-user"></i>
+                <span>You</span>
+            </button>
+            <button>
+                <i class="fa-regular fa-square-plus"></i>
+                <span>Subscriptions</span>
+            </button>
+            <button>
+                <i class="fa-solid fa-ellipsis"></i>
+                <span>More</span>
+            </button>
+        </div>
+    </aside>
+   
+    <div class="divider">
+        <header>
+            <nav>
+                <div class="search-container">
+                    <input type="text" placeholder="Search">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <button><i class="ri-mic-line"></i></button>
+                <button><i class="fa-solid fa-plus"></i> Create</button>
+                <button><i class="fa-solid fa-bell"></i></button>
+                <button><i class="fa-solid fa-user"></i></button>
+            </nav>
+            <div class="categories">
+                <span><i class="fa-solid fa-plus"></i> Custom feed</span>
+                <span>All</span>
+                <span>Music</span>
+                <span>Gaming</span>
+                <span>Mixes</span>
+                <span>4k Resolution</span>
+                <span>Software engineering</span>
+                <span>Software development</span>
+                <span>AI</span>
+                <span>News</span>            
+            </div>
+        </header>
+
+        <main>
+            <article class="video-card">
+            <div class="thumbnail">
+                <img src="https://picsum.photos/seed/msfs/640/360" alt="DLSS 5 thumbnail">
+                <span class="duration">26:08</span>
+            </div>
+            <div class="video-info">
+                <img class="avatar" src="https://picsum.photos/seed/roflyby/80/80" alt="RoFlyby">
+                <div class="video-text">
+                    <h3 class="video-title">
+                        DLSS 5 + RTX 5090 | MSFS 2024 | Rome → Chicago | INSANE GRAPHICS
+                    </h3>
+                    <p class="video-meta">
+                        <span>RoFlyby</span>
+                        <i class="fa-solid fa-play meta-icon"></i>
+                        <span>945K</span>
+                        <span>1mo ago</span>
+                    </p>
+                    <p class="video-badge">
+                        <i class="fa-solid fa-language"></i> Auto-dubbed
+                    </p>
+                </div>
+                <button class="menu-btn" aria-label="More options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="video-card">
+            <div class="thumbnail">
+                <img src="https://picsum.photos/seed/phonk/640/360" alt="Phonk/Funk thumbnail">
+                <div class="progress">
+                    <span style="width: 72%;"></span>
+                </div>
+                <span class="duration">18:44</span>
+            </div>
+            <div class="video-info">
+                <img class="avatar" src="https://picsum.photos/seed/xenteye/80/80" alt="XENTEYE">
+                <div class="video-text">
+                    <h3 class="video-title">
+                        TOP 10 MOST VIRAL PHONK/FUNK 2026 🎵
+                    </h3>
+                    <p class="video-meta">
+                        <span class="italic">XENTEYE</span>
+                        <i class="fa-solid fa-play meta-icon"></i>
+                        <span>1.7M</span>
+                        <span>2mo ago</span>
+                    </p>
+                </div>
+                <button class="menu-btn" aria-label="More options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="video-card">
+            <div class="thumbnail">
+                <img src="https://picsum.photos/seed/mahabharat/640/360" alt="Mahabharat BGM">
+                <span class="duration">8:04</span>
+            </div>
+            <div class="video-info">
+                <img class="avatar" src="https://picsum.photos/seed/asl/80/80" alt="All_Songs">
+                <div class="video-text">
+                    <h3 class="video-title">
+                        Mahabharat sad bgm(instrumental)
+                    </h3>
+                    <p class="video-meta">
+                        <span>All_Songs</span>
+                        <i class="fa-solid fa-play meta-icon"></i>
+                        <span>1.8M</span>
+                        <span>3y ago</span>
+                    </p>
+                </div>
+                <button class="menu-btn" aria-label="More options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+        </article>
+
+        <!-- Card 4: Standard card -->
+        <article class="video-card">
+            <div class="thumbnail">
+                <img src="https://picsum.photos/seed/mechkeys/640/360" alt="Mechanical Keyboard build">
+                <span class="duration">14:22</span>
+            </div>
+            <div class="video-info">
+                <img class="avatar" src="https://picsum.photos/seed/switchworks/80/80" alt="SwitchWorks">
+                <div class="video-text">
+                    <h3 class="video-title">
+                        I Built a Custom Mechanical Keyboard From Scratch (Sound Test)
+                    </h3>
+                    <p class="video-meta">
+                        <span>SwitchWorks</span>
+                        <i class="fa-solid fa-play meta-icon"></i>
+                        <span>420K</span>
+                        <span>3d ago</span>
+                    </p>
+                </div>
+                <button class="menu-btn" aria-label="More options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+        </article>
+
+        <!-- Card 5: With progress bar + italic channel -->
+        <article class="video-card">
+            <div class="thumbnail">
+                <img src="https://picsum.photos/seed/lofinight/640/360" alt="Lofi beats">
+                <div class="progress">
+                    <span style="width: 35%;"></span>
+                </div>
+                <span class="duration">1:02:15</span>
+            </div>
+            <div class="video-info">
+                <img class="avatar" src="https://picsum.photos/seed/chillwave/80/80" alt="ChillWave">
+                <div class="video-text">
+                    <h3 class="video-title">
+                        3 AM Coding Session — Deep Focus Lofi Beats 🎧
+                    </h3>
+                    <p class="video-meta">
+                        <span class="italic">ChillWave</span>
+                        <i class="fa-solid fa-play meta-icon"></i>
+                        <span>892K</span>
+                        <span>1y ago</span>
+                    </p>
+                </div>
+                <button class="menu-btn" aria-label="More options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+        </article>
+
+        <!-- Card 6: With Auto-dubbed badge -->
+        <article class="video-card">
+            <div class="thumbnail">
+                <img src="https://picsum.photos/seed/blackhole/640/360" alt="Black hole documentary">
+                <span class="duration">32:47</span>
+            </div>
+            <div class="video-info">
+                <img class="avatar" src="https://picsum.photos/seed/cosmoslab/80/80" alt="Cosmos Lab">
+                <div class="video-text">
+                    <h3 class="video-title">
+                        What Happens Inside a Black Hole? | 4K Documentary
+                    </h3>
+                    <p class="video-meta">
+                        <span>Cosmos Lab</span>
+                        <i class="fa-solid fa-play meta-icon"></i>
+                        <span>3.1M</span>
+                        <span>5mo ago</span>
+                    </p>
+                    <p class="video-badge">
+                        <i class="fa-solid fa-language"></i> Auto-dubbed
+                    </p>
+                </div>
+                <button class="menu-btn" aria-label="More options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+        </article>
+        </main>
+    </div>
+</body>
+</html>
